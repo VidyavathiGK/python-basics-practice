@@ -10,6 +10,6 @@ while temp > 0:
     temp //= 10
 
 if total == n:
-    print("Strong number")
+    print("Strong Number")
 else:
-    print("Not a Strong number")
+    print("Not a Strong Number")
